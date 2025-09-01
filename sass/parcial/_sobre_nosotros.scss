@@ -1,0 +1,36 @@
+.historia {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;   // espacio entre columnas
+  padding: 2rem;
+}
+
+.filosofia {
+  gap: 2rem;   // espacio entre bloques
+  padding: 2rem;
+
+  // Para las imágenes del equipo
+  .grilla1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); // dos columnas iguales
+    gap: 1.5rem;                           // separación entre imágenes
+    justify-items: center;                 // centra cada ítem en su celda
+    align-items: center;                   // centra verticalmente
+    padding: 2rem;
+
+    img {
+      width: 100%;       // que se adapten al ancho de la celda
+      max-width: 500px;  // límite máximo
+      height: auto;      // mantiene proporción
+    }
+  }
+}
+
+
+@media (max-width: 480px){
+  .historia{
+    flex-direction: column;
+  }
+
+
+}

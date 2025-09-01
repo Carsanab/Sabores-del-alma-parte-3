@@ -1,0 +1,105 @@
+@use "variables" as*;
+
+.menu {
+  padding: 20px;
+
+  .Platos {
+    display: grid;
+    grid-template-columns: 1fr 1fr; // dos columnas
+    grid-template-rows: auto auto; // dos filas
+    gap: 20px;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-bottom: 10px;
+
+        span {
+          display: block;
+          font-size: 0.9em;
+          color: $color5;
+        }
+      }
+    }
+  }
+}
+
+.galeria {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  grid-template-rows: repeat(2, auto);   
+  gap: 20px;
+
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease; /* Para la transición de la animación de las imágenes */
+  }
+
+  img:hover{
+    transform: scale(1.1); /* Animación al pasar el cursor encima */
+  }
+}
+
+
+/* Estilos para responsive */
+@media (max-width: 480px) {
+  .menu {
+    padding: 20px;
+
+    .Platos {
+      display: grid;
+      grid-template-columns: 1fr; 
+      grid-auto-rows: auto;
+      gap: 15px;
+      padding: 0;
+
+      h2 {
+        font-size: 1.2em;
+        margin-bottom: 5px;
+      }
+
+      ul {
+        li {
+          margin-bottom: 8px;
+
+          span {
+            font-size: 0.85em;
+            color: $color5;
+          }
+        }
+      }
+    }
+  }
+
+  .grid-galeria {
+    grid-template-columns: repeat(2, 1fr); // ✅ ahora sí se aplica
+    gap: 10px;
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  }
+}

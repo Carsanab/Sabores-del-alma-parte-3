@@ -1,0 +1,56 @@
+// Paleta de colores usados
+$color1:#561C24;
+$color2:#6D2932;
+$color3:#C7B7A3;
+$color4:#E8D8C4;
+$color5:#666;
+
+$color6:#ccc;
+$color7:#e3011f;
+
+
+
+/* reseteo de margenes generales */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+//Para todo el cuerpo
+body{
+    margin: 0;
+    overflow:scroll; 
+}
+
+h1{
+    font-size: 30px;
+    color: $color1;
+    font-weight:700;
+    
+}
+
+h2{
+    font-size: 20px;
+    color: $color1;
+    
+}
+
+p,ul{
+  font-size: 18px;
+  color: $color2;
+  text-align: justify;
+  line-height: 1.6;   
+}
+
+/* para ls imágenes */
+img{
+  border-radius: 10px;/* esquinas redondeadas */
+}
+
+
+
+
+
+
+
+

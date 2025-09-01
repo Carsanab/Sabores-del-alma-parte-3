@@ -1,0 +1,49 @@
+// Estilo para eñ cuerpo
+
+/* Estilo para el cuerpo */
+
+.hero {
+  display: flex;
+  justify-content: space-between; // separación entre texto y carrusel
+  gap: 2rem;                      // espacio entre columnas
+  padding: 2rem;
+
+  > div:first-child {
+    flex: 1;         // se adapta al espacio
+    text-align: left;
+  }
+
+  .carousel {
+    flex: 2;         // que se vea más grande
+    max-width: 700px; // límite
+  }
+
+  .eslogan {
+    text-align: justify;
+    line-height: 1.6;   // mejora la legibilidad
+    max-width: 700px;   // evita que el texto sea muy ancho
+  }
+}
+
+.presentacion,
+.horarios {
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+/* Ajuste responsivo */
+@media (max-width: 480px){
+.hero {
+    //padding-top: 150px;
+    flex-direction: column; /* en móviles se apilan */
+    text-align: center;
+  }
+
+   .mariana{
+      width:50%;
+      align-items: center;
+
+    }
+
+    }

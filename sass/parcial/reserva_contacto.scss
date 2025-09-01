@@ -1,0 +1,130 @@
+@use "variables" as*;
+
+/*Estilos para reservas */
+
+
+.reservas {
+  display: flex;
+  flex-direction: column;    
+  align-items: center;       
+  justify-content: center;   
+  min-height: 100vh;         
+  padding: 2rem;
+  text-align: center;
+
+  .formulario {
+    display: flex;
+    flex-direction: column;   
+    gap: 1rem;                
+    width: 100%;              
+    max-width: 800px;         
+    padding: 2rem;
+    border: 1px solid $color6;   
+    border-radius: 10px;      
+    background: $color4;      
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    label {
+      color:$color1;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    input,
+    button {
+      padding: 0.75rem;
+      font-size: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background: $color1;
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      transition: background 0.3s ease;
+
+      &:hover {
+        background: $color7;
+      }
+    }
+  }
+}
+
+
+/* Estilo para Contacto */
+.contacto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  justify-content: center;
+  gap: 2rem;             
+  padding: 2rem;
+  min-height: 100vh;     
+
+  .datos,
+  .horarios {
+    text-align: center;
+    font-size: 1.1rem;
+  }
+
+  .cuerpo_formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;          
+    max-width: 900px;     
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    
+
+    .formulario {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;             
+      width: 100%;
+
+      label {
+        text-align: left;
+        font-weight: 600;
+        color: #333;
+      }
+
+      input,
+      textarea {
+        padding: 0.8rem;
+        font-size: 1rem;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        width: 100%;
+      }
+
+      button {
+        padding: 0.9rem;
+        font-size: 1rem;
+        border: none;
+        border-radius: 6px;
+        background-color: $color1;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s ease;
+
+        &:hover {
+          background-color: $color7;
+        }
+      }
+    }
+  }
+}
+
+
+/* Estilos para responsive */
+@media (max-width: 480px) {
+.contacto {
+  display: flex;
+  align-items:flex-start;  /* alinear a la izquierda */
+  } 
+}  
