@@ -185,7 +185,7 @@ footer .whatsapp {
 }
 .filosofia .grilla1 {
   display: grid;
-  grid-template-columns: repeat(1, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
   justify-items: center;
   align-items: center;
@@ -198,8 +198,12 @@ footer .whatsapp {
 }
 
 @media (max-width: 480px) {
+ 
   .historia {
     flex-direction: column;
+  }
+  .filosofia .grilla1 {
+  grid-template-columns: repeat(1, 1fr);
   }
 }
 .menu {
